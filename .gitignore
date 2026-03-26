@@ -138,6 +138,7 @@ celerybeat.pid
 .env
 .envrc
 .venv
+debug_html/
 env/
 venv/
 ENV/
